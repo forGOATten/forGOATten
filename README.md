@@ -3,13 +3,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=forgoatten&label=Profile%20views&color=0e75b6&style=flat" alt="forgoatten" /> </p>
 
-- 🔭 I’m currently collaborating on [Valorant-Stats](https://github.com/forGOATten/Valorant-Stats)
+- 🔭 I’m currently working on [job-tracker](https://github.com/forGOATten/jobtracker)
 
-- 🌱 I’m currently learning **Artificial Intelligence, Data Analytics, and Computer Networks**
+- 🌱 I’m currently learning **FULL-STACK DEVELOPMENT, AUTOMATION, DATABASE**
 
 - 📫 How to reach me **gordenqh@gmail.com**
 
-- ⚡ Fun fact **I enjoy watching competitive Valorant**
+- ⚡ Fun fact **I enjoy playing card games such as RIFTBOUND and MAGIC THE GATHERING**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
